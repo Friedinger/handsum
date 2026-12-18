@@ -100,4 +100,9 @@ jobs:
         api/config.local.php
         .htaccess
         .htpasswd
-    secrets: inherit
+    secrets:
+      SFTP_HOST: ${{ secrets.SFTP_HOST }}
+      SFTP_USER: ${{ secrets.SFTP_USER }}
+      SFTP_PASSWORD: ${{ secrets.SFTP_PASSWORD }}
+      SFTP_KNOWN_HOSTS: ${{ secrets.SFTP_KNOWN_HOSTS }}
+      HTAUTH_DIR: ${{ secrets.HTAUTH_DIR }}
