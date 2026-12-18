@@ -12,6 +12,9 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'push' }}
 
 jobs:
+  lint-workflows:
+    uses: Friedinger/configs/.github/workflows/action-lint-workflows.yml@ad998a2cf4dea30096af38b33c2183321b818ae8 # v1.8.0
+
   client:
     name: Test and build client
     runs-on: ubuntu-latest
@@ -89,7 +92,7 @@ jobs:
   deploy:
     name: Deploy to server
     if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
-    needs: [client, server]
+    needs: [lint-workflows, client, server]
     concurrency:
       group: deploy
       cancel-in-progress: false
