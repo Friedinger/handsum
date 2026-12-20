@@ -1,5 +1,5 @@
 x-php: &php
-  image: php:8.5.13-cli-alpine@sha256:4079f0dc6b75f9dbd64bd0e41aae342795f045645a9dae60536601864e6275b0
+  image: php:8.5.13-cli-alpine@sha256:eb7c190e1139628cf525f10633bcaf94db1c5af75da8efc3fb83045df775a734
   volumes:
     - ./server:/server:Z
 
