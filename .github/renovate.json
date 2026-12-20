@@ -10,6 +10,12 @@
       "matchManagers": ["composer"],
       "matchDepNames": ["php"],
       "enabled": false
+    },
+    {
+      "description": "The images only run dev tooling and tests, so a version update is enough; digest-only updates never meet the minimum release age",
+      "matchDatasources": ["docker"],
+      "matchUpdateTypes": ["digest"],
+      "enabled": false
     }
   ]
 }
