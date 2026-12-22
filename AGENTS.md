@@ -33,7 +33,7 @@ Browser-based multiplayer card game prototype (2–8 players, join via link). No
 ## Tech
 
 - TypeScript (strict, `erasableSyntaxOnly`) + Vite + Vue 3, Vitest, ESLint (typescript-eslint strict type-checked, eslint-plugin-vue) + Prettier with default settings. Type checking via `vue-tsc`. Node version pinned in `mise.toml`.
-- Config follows the maintainer's other projects (e.g. `Friedinger/imgsplit`): pinned action SHAs with version comments, shared workflows and Renovate presets from `Friedinger/configs`.
+- Config conventions: pinned action SHAs with version comments, shared workflows and Renovate presets from `Friedinger/configs`.
 - Imports are sorted by `eslint-plugin-simple-import-sort`, CSS declarations by `prettier-plugin-css-order` (SMACSS); `npm run fix` applies both.
 - Everything bundled locally: no CDNs, no external fonts, no tracking, no accounts. The server needs no ini settings, no mod_rewrite and no database.
 - Vite `base` is relative (`./`) and the API URL is relative to the page, so the build works in any sub-folder.
