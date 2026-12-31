@@ -13,7 +13,7 @@ concurrency:
 
 jobs:
   lint-workflows:
-    uses: Friedinger/configs/.github/workflows/action-lint-workflows.yml@1c4f8e5702ce8feca8a4796920417c1e3ce3261a # v1.9.0
+    uses: Friedinger/configs/.github/workflows/action-lint-workflows.yml@4fbb24d827a9dbf51ce0741d55bf10625a89d3e4 # v1.10.0
 
   client:
     name: Test and build client
@@ -96,7 +96,7 @@ jobs:
     concurrency:
       group: deploy
       cancel-in-progress: false
-    uses: Friedinger/configs/.github/workflows/action-deploy-sftp.yml@1c4f8e5702ce8feca8a4796920417c1e3ce3261a # v1.9.0
+    uses: Friedinger/configs/.github/workflows/action-deploy-sftp.yml@4fbb24d827a9dbf51ce0741d55bf10625a89d3e4 # v1.10.0
     with:
       environment: prod
       path: site
