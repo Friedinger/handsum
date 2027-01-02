@@ -12,7 +12,7 @@ const COMMIT_HASH_PATTERN = /^[0-9a-f]{7,40}$/;
 const REPOSITORY_URL_PATTERN = /^https:\/\/[^\s/]+(\/[\w.-]+)+$/;
 const SHORT_HASH_LENGTH = 7;
 /** Matches the "📜 Disclaimer" heading of the README. */
-const README_DISCLAIMER_ANCHOR = "#-disclaimer";
+const README_DISCLAIMER_ANCHOR = "#disclaimer";
 
 function repositoryUrlFrom(env: BuildEnv): string | null {
   const repository = (env.VITE_REPOSITORY_URL ?? "").trim().replace(/\/+$/, "");
