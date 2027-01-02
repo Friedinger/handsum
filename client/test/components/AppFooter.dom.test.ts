@@ -145,7 +145,7 @@ describe("disclaimerUrlFrom", () => {
       disclaimerUrlFrom({
         VITE_REPOSITORY_URL: "https://github.com/Friedinger/handsum/",
       }),
-    ).toBe("https://github.com/Friedinger/handsum#-disclaimer");
+    ).toBe("https://github.com/Friedinger/handsum#disclaimer");
   });
 
   it("gives no link without a valid https repository address", () => {
